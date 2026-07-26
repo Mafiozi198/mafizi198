@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>hello)</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* background-color: #0f172a; */
+            margin: 0;
+            font-family: sans-serif;
+            overflow: hidden;
+
+            background-image: url("photo.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .magic {
+            padding: 15px 30px;
+            font-size: 18px;
+            color: gray;
+            background: linear-gradient(45deg, #800000, #ff6666);
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(128, 0, 0, 0.9), 0 0 60px rgba(255, 102, 102, 0.9);
+            transition: all 0.3s ease; /* Поставили точку с запятой */
+
+            /* Дописываем смещение вниз по середине */
+            position: absolute;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .magic:hover {
+            transform: translateX(-50%) scale(1.2);
+            box-shadow: 0 0 25px #800000, 0 0 50px #ff6666;
+        }
+        .menu-container {
+    display: flex;
+    justify-content: center; /* Центрируем карточки на экране */
+    gap: 30px;              /* Расстояние между рамками */
+    width: 90%;             /* Контейнер занимает почти всю ширину */
+    max-width: 1200px;      /* Но не растягивается слишком сильно на огромных мониторах */
+}
+
+/* Стиль для каждой из трех рамок */
+.menu-card {
+    background-color: rgba(15, 23, 42, 0.75); /* Плотный темный полупрозрачный фон */
+    border: 2px solid #ff6666;                 /* Наша красивая светло-красная рамка */
+    border-radius: 16px;                       /* Закругленные углы */
+    padding: 25px;                             /* Отступы внутри рамки, чтобы тексту было просторно */
+    color: white;                              /* Основной цвет текста */
+    text-align: center;                        /* Выравниваем текст по центру внутри рамки */
+    box-shadow: 0 0 15px rgba(128, 0, 0, 0.4); /* Мягкое темно-красное свечение вокруг рамок */
+    flex: 1;                                   /* Заставляет все три рамки быть абсолютно одинаковой ширины */
+
+    /* Плавный переход для увеличения, смены цвета рамки и тени */
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Оформление заголовков внутри рамок (Завтрак, Обед, Ужин) */
+.menu-card h2 {
+    margin-top: 0;
+    color: #ff6666;         /* Делаем заголовки огненно-красными */
+    font-size: 26px;
+    letter-spacing: 1px;    /* Немного растягиваем буквы для стиля */
+}
+
+/* Оформление описания блюд */
+.menu-card p {
+    font-size: 16px;
+    line-height: 1.5;       /* Делаем приятный отступ между строками текста */
+    color: #e2e8f0;         /* Светло-серый цвет текста, чтобы глаза не уставали */
+    margin-bottom: 0;
+}
+
+/* 🔥 ЭФФЕКТ ПРИ НАВЕДЕНИИ НА РАМКУ */
+.menu-card:hover {
+    transform: translateY(-10px) scale(1.05); /* Рамка изящно приподнимается вверх и увеличивается на 5% */
+    border-color: #ffffff;                    /* Рамка загорается ярко-белым */
+    box-shadow: 0 0 30px #ff6666;             /* Свечение взрывается мощным неоново-красным цветом */
+    cursor: pointer;                          /* Курсор превращается в пальчик */
+}
+
+    </style>
+</head>
+<body>
+    <a href="https://t.me/newtelegram_2_3_4_5_6_bot" target="_blank" style="text-decoration: none;">
+        <button class="magic" onclick="createFirework(event)">Тыкни по мне</button>
+    </a>
+    <div class="menu-container">
+
+        <!-- Карточка 1 -->
+        <div class="menu-card">
+            <h2>Завтрак</h2>
+            <p>Омлет с нежным лососем, хрустящий круассан и ароматный кофе капучино.</p>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="menu-card">
+            <h2>Обед</h2>
+            <p>Крем-суп из шампиньонов, сочный стейк с овощами гриль и ягодный морс.</p>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="menu-card">
+            <h2>Ужин</h2>
+            <p>Легкий салат с креветками, запеченная дорадо и зеленый чай с мятой.</p>
+        </div>
+
+    </div>
+</body>
+</html>
